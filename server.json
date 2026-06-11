@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/cplug-mcp",
+  "title": "CPlug (ConnectPlug)",
+  "description": "ConnectPlug (CPlug) POS and ERP for restaurants, food service and retail, with the full official RES",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/cplug-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_cplug"
+    }
+  ]
+}
